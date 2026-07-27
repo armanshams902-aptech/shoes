@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | TEMPO Running Shoes</title>
+    <meta name="description"
+        content="Questions about sizing, an order, or wholesale? Reach the TEMPO team directly. We reply to every message within one business day.">
+    <meta name="keywords" content="TEMPO contact, running shoe support, customer service, TEMPO email">
+    <link rel="canonical" href="https://www.tempo-run.com/contact.html">
+
+    <meta property="og:title" content="Contact Us | TEMPO Running Shoes">
+    <meta property="og:description"
+        content="Reach the TEMPO team directly. We reply to every message within one business day.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.tempo-run.com/contact.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== HEADER / NAV ===== -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo" aria-label="TEMPO home">
+                TEMPO<span class="logo-dot">.</span>
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="technology.html">Technology</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="shop.html" class="btn btn-primary btn-small">Shop Now</a>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+                    aria-controls="main-nav">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ===== PAGE BANNER ===== -->
+        <section class="shop-banner" aria-label="Contact introduction">
+            <div class="shop-banner-lanes" aria-hidden="true"></div>
+            <div class="container shop-banner-inner">
+                <p class="breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> Contact</p>
+                <h1>Talk to someone who runs.</h1>
+                <p class="shop-banner-sub">Sizing questions, order issues, wholesale inquiries — send it over. A real
+                    person on the team replies within one business day.</p>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section class="contact-section" aria-labelledby="contact-heading">
+            <div class="container contact-grid">
+
+                <!-- Form -->
+                <div class="contact-form-wrap">
+                    <h2 id="contact-heading" class="visually-hidden">Send us a message</h2>
+
+                    <form id="contact-form" novalidate>
+
+                        <div class="form-group">
+                            <label for="full-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                            <input type="text" id="full-name" name="fullName" placeholder="Ayesha Khan" maxlength="60"
+                                required aria-required="true" aria-describedby="full-name-error">
+                            <span class="field-error" id="full-name-error" role="alert" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required
+                                    aria-required="true" aria-describedby="email-error">
+                                <span class="field-error" id="email-error" role="alert" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number <span class="req" aria-hidden="true">*</span></label>
+                                <input type="tel" id="phone" name="phone" placeholder="+92 300 1234567" required
+                                    aria-required="true" aria-describedby="phone-error">
+                                <span class="field-error" id="phone-error" role="alert" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject <span class="req" aria-hidden="true">*</span></label>
+                            <input type="text" id="subject" name="subject" placeholder="Question about sizing"
+                                maxlength="100" required aria-required="true" aria-describedby="subject-error">
+                            <span class="field-error" id="subject-error" role="alert" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+                            <textarea id="message" name="message" rows="6" maxlength="800"
+                                placeholder="Tell us what's going on..." required aria-required="true"
+                                aria-describedby="message-error message-count"></textarea>
+                            <div class="form-group-footer">
+                                <span class="field-error" id="message-error" role="alert" aria-live="polite"></span>
+                                <span class="char-count" id="message-count">0 / 800</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full" id="contact-submit">Send Message</button>
+
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+
+                <!-- Info -->
+                <aside class="contact-info" aria-label="Other ways to reach us">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon" aria-hidden="true">
+                            <svg viewBox="0 0 48 48" width="26" height="26">
+                                <path d="M24 44s14-12.6 14-23A14 14 0 0 0 10 21c0 10.4 14 23 14 23z"
+                                    stroke="currentColor" stroke-width="3" fill="none" />
+                                <circle cx="24" cy="21" r="5" stroke="currentColor" stroke-width="3" fill="none" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Visit Us</h3>
+                            <p>Studio 4B, Korangi Industrial Area<br>Karachi, Sindh 74900</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon" aria-hidden="true">
+                            <svg viewBox="0 0 48 48" width="26" height="26">
+                                <rect x="6" y="10" width="36" height="28" rx="3" stroke="currentColor" stroke-width="3"
+                                    fill="none" />
+                                <path d="M6 13l18 14 18-14" stroke="currentColor" stroke-width="3" fill="none"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Email Us</h3>
+                            <p><a href="mailto:hello@tempo-run.com">hello@tempo-run.com</a><br>Replies within 1 business
+                                day</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon" aria-hidden="true">
+                            <svg viewBox="0 0 48 48" width="26" height="26">
+                                <path
+                                    d="M14 6c2 3 3 6 3 9l-4 4c1.5 5 5.5 9 10.5 10.5l4-4c3 0 6 1 9 3v6c0 2-2 4-4 4C17 38 10 21 10 10c0-2 2-4 4-4z"
+                                    stroke="currentColor" stroke-width="3" fill="none" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p><a href="tel:+922135678900">+92 21 3567 8900</a><br>Mon–Fri, 10am–6pm PKT</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon" aria-hidden="true">
+                            <svg viewBox="0 0 48 48" width="26" height="26">
+                                <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="3" fill="none" />
+                                <path d="M24 14v10l7 5" stroke="currentColor" stroke-width="3" fill="none"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Store Hours</h3>
+                            <p>Mon–Sat: 10am – 8pm<br>Sunday: 12pm – 6pm</p>
+                        </div>
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+
+        <!-- ===== FAQ STRIP ===== -->
+        <section class="faq-strip" aria-labelledby="faq-heading">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Before You Write In</p>
+                    <h2 id="faq-heading">Quick answers</h2>
+                </div>
+                <div class="faq-grid">
+                    <div class="faq-item reveal">
+                        <h3>What's your return policy?</h3>
+                        <p>Unworn pairs can be returned within 30 days of delivery for a full refund.</p>
+                    </div>
+                    <div class="faq-item reveal">
+                        <h3>Do you ship internationally?</h3>
+                        <p>Currently we ship within Pakistan only, with regional expansion planned for 2027.</p>
+                    </div>
+                    <div class="faq-item reveal">
+                        <h3>How do I know my size?</h3>
+                        <p>Check the Sizing &amp; Fit tab on any product page, or email us your usual size for a
+                            recommendation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo logo--footer">TEMPO<span class="logo-dot">.</span></a>
+                <p>Precision running shoes, engineered for the runner who counts seconds.</p>
+            </div>
+
+            <nav class="footer-col" aria-label="Shop links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="shop.html">Road Racing</a></li>
+                    <li><a href="shop.html">Daily Trainers</a></li>
+                    <li><a href="shop.html">Trail</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer-col" aria-label="Company links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="technology.html">Technology</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-col">
+                <h4>Follow</h4>
+                <div class="social-icons">
+                     <a href="https://www.instagram.com/?hl=en" target="_blank" rel="noopener noreferrer"
+                        aria-label="TEMPO on Instagram">
+                        <svg viewBox="0 0 24 24" width="20" height="20">
+                            <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"
+                                fill="none" />
+                            <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2" fill="none" />
+                            <circle cx="18" cy="6" r="1.2" fill="currentColor" />
+                        </svg>
+                    </a>
+                    <a href="https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwjQ2KWH79uVAxWEbUECHdVuE7sYACICCAEQABoCd3M&co=1&ase=2&gclid=CjwKCAjwyOzSBhBTEiwAmxvJ-vF250vhFDDMEcNdTH9WS6GeplbMxZyYwhlhoJQsySXFT7riUrPxqRoCY8oQAvD_BwE&cid=CAASugHkaGqCrrHcXTPSigH5XK08zuZOnZu5qAGSN4rEOcdpS08jpCP_RW2auk4iywVhndnKzpOtTx6vCsoxmaAyhUHCbC5JcRgIJoItrxKVG49zJgyZPx5BViqDhbx5RpfeNP5ELZ_A-enzai8-Iak7Wrj91VKkqfJmLVrGBXNy-0uKmCQbXUJKyaC1MAK-8nIAzsGNT1ci-rOIa1n0Z9ykGbCq3fQ5WRlK00DyTq0HyffMMXdVuXqvNNldEy4&cce=2&category=acrcp_v1_32&sig=AOD64_1CuyrfzGjMLLS5f01UgEly2yS65A&q&nis=4&adurl=https://www.facebook.com/campaign/landing.php?campaign_id%3D1653377901%26extra_1%3Ds%7Cc%7C318307045126%7Ce%7Cfacebook%27%7C%26placement%3D%26creative%3D318307045126%26keyword%3Dfacebook%27%26partner_id%3Dgooglesem%26extra_2%3Dcampaignid%253D1653377901%2526adgroupid%253D65139789042%2526matchtype%253De%2526network%253Dg%2526source%253Dnotmobile%2526search_or_content%253Ds%2526device%253Dc%2526devicemodel%253D%2526adposition%253D%2526target%253D%2526targetid%253Dkwd-362360550869%2526loc_physical_ms%253D9077147%2526loc_interest_ms%253D%2526feeditemid%253D%2526param1%253D%2526param2%253D%26gad_source%3D1%26gad_campaignid%3D1653377901%26gbraid%3D0AAAAAD2MkOU0bJiW-yGo5JkL6BY0Q-xak%26gclid%3DCjwKCAjwyOzSBhBTEiwAmxvJ-vF250vhFDDMEcNdTH9WS6GeplbMxZyYwhlhoJQsySXFT7riUrPxqRoCY8oQAvD_BwE&ved=2ahUKEwikz6GH79uVAxXzaqQEHWVXAMQQ0Qx6BAgMEAE"
+                        target="_blank" rel="noopener noreferrer" aria-label="TEMPO on Facebook">
+                        <svg viewBox="0 0 24 24" width="20" height="20">
+                            <path d="M15 8h2V4h-2c-2.2 0-4 1.8-4 4v2H9v4h2v6h4v-6h2.5l.5-4H15V8z" fill="currentColor" />
+                        </svg>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 TEMPO Running Co. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
